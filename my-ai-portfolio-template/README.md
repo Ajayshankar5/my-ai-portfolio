@@ -1,15 +1,14 @@
 # My AI Portfolio
 
-**Name:** 
-**Course:** Generative AI Module
-**Batch / Year:** 
+**Name:** Ajay shankar
+**Course:** Mechanical
+**Batch / Year:** 2024-2028
 
 ## About me
-Write 2 to 3 lines about yourself.
-
+I'm Ajay shankar, a B.E.Mechanical Engineering student interested in desgin nd ai technologies.I enjoy learning  newskill,solving problem,developing innovation solution using technology
 ## Skills I learned
-- 
-- 
+-Basic python 
+- autocad
 
 ## My work
 | Day | Folder | What is inside |
