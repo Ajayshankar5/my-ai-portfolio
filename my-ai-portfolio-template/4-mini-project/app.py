@@ -9,9 +9,10 @@ from groq import APIError, AuthenticationError, Groq, RateLimitError
 
 load_dotenv()
 
-MODEL_NAME = "llama-3.1-8b-instant"
-PROMPT_PATH = Path("prompts/study_plan_prompt.txt")
-DEFAULT_CSV_PATH = Path("data/sample_marks.csv")
+MODEL_NAME = "openai/gpt-oss-120b"
+BASE_DIR = Path(__file__).resolve().parent
+PROMPT_PATH = BASE_DIR / "prompts" / "study_plan_prompt.txt"
+DEFAULT_CSV_PATH = BASE_DIR / "data" / "sample_marks.csv"
 BANNED_TERMS = ["weak student", "poor student", "failing student", "bad at", "dumb", "lazy"]
 
 
