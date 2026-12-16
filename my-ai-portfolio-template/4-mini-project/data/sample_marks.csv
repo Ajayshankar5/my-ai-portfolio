@@ -1,0 +1,7 @@
+student_id,student_name,math,physics,chemistry,english,computer_science
+S001,Aarav,42,55,48,78,82
+S002,Diya,88,91,85,90,94
+S003,Rohan,65,,70,60,72
+S004,Meera,96,95,94,92,98
+S005,Kabir,35,40,38,52,45
+S006,Ananya,74,68,,81,79
