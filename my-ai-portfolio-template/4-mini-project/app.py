@@ -78,16 +78,20 @@ def validate_and_parse_plan(raw_text: str) -> tuple[dict | None, str | None]:
 
 def generate_study_plan(api_key: str, stats: dict, prompt_template: str) -> tuple[dict | None, str | None]:
     """Send ONLY the single student's computed row metrics to Groq."""
-    prompt = prompt_template.format(
-        student_id=stats["student_id"],
-        student_name=stats["student_name"],
-        subject_marks_json=json.dumps(stats["subject_marks"]),
-        missing_subjects=", ".join(stats["missing_subjects"]) if stats["missing_subjects"] else "None",
-        total_marks=stats["total_marks"],
-        average_marks=stats["average_marks"],
-        lowest_subject=stats["lowest_subject"],
-        highest_subject=stats["highest_subject"],
-    )
+    replacements = {
+        "{student_id}": str(stats["student_id"]),
+        "{student_name}": str(stats["student_name"]),
+        "{subject_marks_json}": json.dumps(stats["subject_marks"]),
+        "{missing_subjects}": ", ".join(stats["missing_subjects"]) if stats["missing_subjects"] else "None",
+        "{total_marks}": str(stats["total_marks"]),
+        "{average_marks}": str(stats["average_marks"]),
+        "{lowest_subject}": str(stats["lowest_subject"]),
+        "{highest_subject}": str(stats["highest_subject"]),
+    }
+
+    prompt = prompt_template
+    for placeholder, value in replacements.items():
+        prompt = prompt.replace(placeholder, value)
 
     try:
         client = Groq(api_key=api_key)
