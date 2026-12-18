@@ -3,7 +3,7 @@
 A Streamlit web application that analyzes student exam scores deterministically with `pandas` and generates structured, supportive weekly study plans via the Groq API.
 
 ## Live App
-- **Streamlit Community Cloud:** `<INSERT_YOUR_STREAMLIT_APP_URL_HERE>`
+- **Streamlit Community Cloud:** `https://my-ai-portfolio-44gxkqzvj3niynfwssz7xg.streamlit.app/`
 
 ## Problem & Dataset Source
 - **Problem:** Teachers and students need actionable, encouraging study schedules tailored to individual performance without risking LLM arithmetic hallucinations or exposing full class datasets.
